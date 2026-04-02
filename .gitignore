@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.npy
+*.npz

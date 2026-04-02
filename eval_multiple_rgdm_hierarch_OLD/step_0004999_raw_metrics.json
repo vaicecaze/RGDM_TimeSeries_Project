@@ -1,0 +1,44 @@
+{
+  "label": "step_0004999_raw",
+  "num_real": 256,
+  "num_generated": 256,
+  "signal_length": 256,
+  "channels": 1,
+  "spectral_l1_full": 0.14010189473628998,
+  "spectral_l2_full": 0.04224327951669693,
+  "spectral_l1_truncated": 0.13990911841392517,
+  "spectral_l2_truncated": 0.042945317924022675,
+  "autocorr_l1": 0.29462647438049316,
+  "autocorr_l2": 0.05884922668337822,
+  "real_stats": {
+    "mean_mean": -2.2464519133791327e-10,
+    "std_mean": 4.732666258888685e-09,
+    "mean_std": 0.9870871305465698,
+    "std_std": 0.16018424928188324,
+    "mean_rms": 0.987087070941925,
+    "std_rms": 0.16018424928188324,
+    "mean_total_variation": 0.2793947160243988,
+    "std_total_variation": 0.01808979921042919
+  },
+  "gen_stats": {
+    "mean_mean": -0.0010002217022702098,
+    "std_mean": 0.0019577161874622107,
+    "mean_std": 1.0593911409378052,
+    "std_std": 0.16449321806430817,
+    "mean_rms": 1.0593931674957275,
+    "std_rms": 0.16449517011642456,
+    "mean_total_variation": 0.29422324895858765,
+    "std_total_variation": 0.018184440210461617
+  },
+  "pairwise_l2_diversity_mean": 24.021862030029297,
+  "nearest_real_l2": {
+    "mean": 15.651532173156738,
+    "std": 1.4422571659088135,
+    "min": 12.271621704101562,
+    "max": 21.430477142333984
+  },
+  "real_spectral_centroid": 15.94279670715332,
+  "gen_spectral_centroid": 15.86539077758789,
+  "real_dominant_mode": 2,
+  "gen_dominant_mode": 1
+}

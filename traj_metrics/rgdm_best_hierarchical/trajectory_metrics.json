@@ -1,0 +1,2470 @@
+{
+  "trajectory_path": ".\\samples\\rgdm_best_hierarchical\\trajectory.pt",
+  "num_steps": 81,
+  "low_modes": [
+    4,
+    8,
+    16,
+    32,
+    48
+  ],
+  "max_lag": 32,
+  "per_step_metrics": [
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 128.16082763671875,
+      "dominant_mode": 150,
+      "mean_total_variation": 1.112807273864746,
+      "std_total_variation": 0.052689000964164734,
+      "low_mode_energy_fractions": {
+        "4": 0.015783829843694044,
+        "8": 0.03825372299873556,
+        "16": 0.06942777676145151,
+        "32": 0.12087796501475581,
+        "48": 0.18221177263594784
+      },
+      "summary_stats": {
+        "mean_mean": -0.015690436586737633,
+        "std_mean": 0.042424675077199936,
+        "mean_std": 0.9853864312171936,
+        "std_std": 0.04625367000699043,
+        "mean_rms": 0.9864288568496704,
+        "std_rms": 0.046151287853717804,
+        "mean_total_variation": 1.112807273864746,
+        "std_total_variation": 0.052689000964164734
+      },
+      "trajectory_index": 0,
+      "reverse_step_from_start": 0,
+      "reverse_step_to_end": 80,
+      "denoising_progress": 0.0
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 68.68023681640625,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.7721567153930664,
+      "std_total_variation": 0.03738042712211609,
+      "low_mode_energy_fractions": {
+        "4": 0.41708454896779595,
+        "8": 0.552523622186477,
+        "16": 0.5654211075888512,
+        "32": 0.5690380592096711,
+        "48": 0.5749232335364216
+      },
+      "summary_stats": {
+        "mean_mean": -0.01780141144990921,
+        "std_mean": 0.04252493381500244,
+        "mean_std": 0.9237262606620789,
+        "std_std": 0.1506694108247757,
+        "mean_rms": 0.9249213933944702,
+        "std_rms": 0.15038953721523285,
+        "mean_total_variation": 0.7721567153930664,
+        "std_total_variation": 0.03738042712211609
+      },
+      "trajectory_index": 1,
+      "reverse_step_from_start": 1,
+      "reverse_step_to_end": 79,
+      "denoising_progress": 0.0125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 40.20887756347656,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.6603491902351379,
+      "std_total_variation": 0.037438344210386276,
+      "low_mode_energy_fractions": {
+        "4": 0.4149329478511877,
+        "8": 0.7526169103506195,
+        "16": 0.7904226084940983,
+        "32": 0.7919857473122776,
+        "48": 0.7927833456696478
+      },
+      "summary_stats": {
+        "mean_mean": -0.018406782299280167,
+        "std_mean": 0.04255971312522888,
+        "mean_std": 1.042621374130249,
+        "std_std": 0.20306040346622467,
+        "mean_rms": 1.043689250946045,
+        "std_rms": 0.2028685361146927,
+        "mean_total_variation": 0.6603491902351379,
+        "std_total_variation": 0.037438344210386276
+      },
+      "trajectory_index": 2,
+      "reverse_step_from_start": 2,
+      "reverse_step_to_end": 78,
+      "denoising_progress": 0.025
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 23.114585876464844,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.48552146553993225,
+      "std_total_variation": 0.03667442873120308,
+      "low_mode_energy_fractions": {
+        "4": 0.4096895824353164,
+        "8": 0.8327229862300011,
+        "16": 0.903241668635201,
+        "32": 0.9055161375165296,
+        "48": 0.9057985308645884
+      },
+      "summary_stats": {
+        "mean_mean": -0.01877274550497532,
+        "std_mean": 0.042572300881147385,
+        "mean_std": 1.0592677593231201,
+        "std_std": 0.2249450832605362,
+        "mean_rms": 1.060326337814331,
+        "std_rms": 0.22476987540721893,
+        "mean_total_variation": 0.48552146553993225,
+        "std_total_variation": 0.03667442873120308
+      },
+      "trajectory_index": 3,
+      "reverse_step_from_start": 3,
+      "reverse_step_to_end": 77,
+      "denoising_progress": 0.0375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 11.855731964111328,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.29454904794692993,
+      "std_total_variation": 0.025373326614499092,
+      "low_mode_energy_fractions": {
+        "4": 0.4168968235068588,
+        "8": 0.8737724140949268,
+        "16": 0.9650510553689348,
+        "32": 0.9678166358501006,
+        "48": 0.9679663182706452
+      },
+      "summary_stats": {
+        "mean_mean": -0.01899678073823452,
+        "std_mean": 0.04258664324879646,
+        "mean_std": 1.0505366325378418,
+        "std_std": 0.23361170291900635,
+        "mean_rms": 1.0516126155853271,
+        "std_rms": 0.23342464864253998,
+        "mean_total_variation": 0.29454904794692993,
+        "std_total_variation": 0.025373326614499092
+      },
+      "trajectory_index": 4,
+      "reverse_step_from_start": 4,
+      "reverse_step_to_end": 76,
+      "denoising_progress": 0.05
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 6.872385025024414,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.1508476734161377,
+      "std_total_variation": 0.013138221576809883,
+      "low_mode_energy_fractions": {
+        "4": 0.42024417009687315,
+        "8": 0.8886216842414655,
+        "16": 0.989248899836316,
+        "32": 0.9926497865448205,
+        "48": 0.9927572406650655
+      },
+      "summary_stats": {
+        "mean_mean": -0.01913168840110302,
+        "std_mean": 0.042605068534612656,
+        "mean_std": 1.046074628829956,
+        "std_std": 0.23708637058734894,
+        "mean_rms": 1.0471608638763428,
+        "std_rms": 0.23689156770706177,
+        "mean_total_variation": 0.1508476734161377,
+        "std_total_variation": 0.013138221576809883
+      },
+      "trajectory_index": 5,
+      "reverse_step_from_start": 5,
+      "reverse_step_to_end": 75,
+      "denoising_progress": 0.0625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.745652198791504,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.09086909890174866,
+      "std_total_variation": 0.010010521858930588,
+      "low_mode_energy_fractions": {
+        "4": 0.4202167286751516,
+        "8": 0.8907983488619039,
+        "16": 0.9944805952401014,
+        "32": 0.9983233051792377,
+        "48": 0.9984109754966632
+      },
+      "summary_stats": {
+        "mean_mean": -0.019071361050009727,
+        "std_mean": 0.04263152554631233,
+        "mean_std": 1.0461375713348389,
+        "std_std": 0.2376520037651062,
+        "mean_rms": 1.047224521636963,
+        "std_rms": 0.23745401203632355,
+        "mean_total_variation": 0.09086909890174866,
+        "std_total_variation": 0.010010521858930588
+      },
+      "trajectory_index": 6,
+      "reverse_step_from_start": 6,
+      "reverse_step_to_end": 74,
+      "denoising_progress": 0.075
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.4988837242126465,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.07082907110452652,
+      "std_total_variation": 0.011094039306044579,
+      "low_mode_energy_fractions": {
+        "4": 0.4204482723887481,
+        "8": 0.8915181832697537,
+        "16": 0.9955282277713384,
+        "32": 0.9995190163817788,
+        "48": 0.9996378403287441
+      },
+      "summary_stats": {
+        "mean_mean": -0.0187671035528183,
+        "std_mean": 0.0426567979156971,
+        "mean_std": 1.0460455417633057,
+        "std_std": 0.23736625909805298,
+        "mean_rms": 1.0471283197402954,
+        "std_rms": 0.23716764152050018,
+        "mean_total_variation": 0.07082907110452652,
+        "std_total_variation": 0.011094039306044579
+      },
+      "trajectory_index": 7,
+      "reverse_step_from_start": 7,
+      "reverse_step_to_end": 73,
+      "denoising_progress": 0.0875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.442747116088867,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06559378653764725,
+      "std_total_variation": 0.011810241267085075,
+      "low_mode_energy_fractions": {
+        "4": 0.4207969561553248,
+        "8": 0.8920123498898129,
+        "16": 0.9957625382260465,
+        "32": 0.9997072509863851,
+        "48": 0.9998897922589255
+      },
+      "summary_stats": {
+        "mean_mean": -0.01836181804537773,
+        "std_mean": 0.042679253965616226,
+        "mean_std": 1.0456993579864502,
+        "std_std": 0.2373630553483963,
+        "mean_rms": 1.0467758178710938,
+        "std_rms": 0.23716510832309723,
+        "mean_total_variation": 0.06559378653764725,
+        "std_total_variation": 0.011810241267085075
+      },
+      "trajectory_index": 8,
+      "reverse_step_from_start": 8,
+      "reverse_step_to_end": 72,
+      "denoising_progress": 0.1
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.431300640106201,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06439302861690521,
+      "std_total_variation": 0.012021372094750404,
+      "low_mode_energy_fractions": {
+        "4": 0.4212167819752362,
+        "8": 0.8924377797776197,
+        "16": 0.9956926055013333,
+        "32": 0.9996826217597173,
+        "48": 0.9999187909463506
+      },
+      "summary_stats": {
+        "mean_mean": -0.01790602318942547,
+        "std_mean": 0.04269758611917496,
+        "mean_std": 1.0451761484146118,
+        "std_std": 0.23732030391693115,
+        "mean_rms": 1.046245813369751,
+        "std_rms": 0.23712339997291565,
+        "mean_total_variation": 0.06439302861690521,
+        "std_total_variation": 0.012021372094750404
+      },
+      "trajectory_index": 9,
+      "reverse_step_from_start": 9,
+      "reverse_step_to_end": 71,
+      "denoising_progress": 0.1125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.427736282348633,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06437207758426666,
+      "std_total_variation": 0.012010336853563786,
+      "low_mode_energy_fractions": {
+        "4": 0.4216427522524765,
+        "8": 0.892893913750477,
+        "16": 0.9956617012627142,
+        "32": 0.9995592529908573,
+        "48": 0.999906769044419
+      },
+      "summary_stats": {
+        "mean_mean": -0.017427951097488403,
+        "std_mean": 0.04271190986037254,
+        "mean_std": 1.044516682624817,
+        "std_std": 0.23739966750144958,
+        "mean_rms": 1.0455790758132935,
+        "std_rms": 0.23720456659793854,
+        "mean_total_variation": 0.06437207758426666,
+        "std_total_variation": 0.012010336853563786
+      },
+      "trajectory_index": 10,
+      "reverse_step_from_start": 10,
+      "reverse_step_to_end": 70,
+      "denoising_progress": 0.125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.430123329162598,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06456003338098526,
+      "std_total_variation": 0.01210321020334959,
+      "low_mode_energy_fractions": {
+        "4": 0.42192282591782426,
+        "8": 0.8931383803576057,
+        "16": 0.9955493139563719,
+        "32": 0.9993854822889664,
+        "48": 0.9998686883607335
+      },
+      "summary_stats": {
+        "mean_mean": -0.01696786656975746,
+        "std_mean": 0.04272303730249405,
+        "mean_std": 1.044002652168274,
+        "std_std": 0.23739509284496307,
+        "mean_rms": 1.045058012008667,
+        "std_rms": 0.23720185458660126,
+        "mean_total_variation": 0.06456003338098526,
+        "std_total_variation": 0.01210321020334959
+      },
+      "trajectory_index": 11,
+      "reverse_step_from_start": 11,
+      "reverse_step_to_end": 69,
+      "denoising_progress": 0.1375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.427961826324463,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06436137109994888,
+      "std_total_variation": 0.012318192981183529,
+      "low_mode_energy_fractions": {
+        "4": 0.42223089132690717,
+        "8": 0.8935041017635578,
+        "16": 0.9956235800848265,
+        "32": 0.9993282713983074,
+        "48": 0.9998246896424728
+      },
+      "summary_stats": {
+        "mean_mean": -0.016532760113477707,
+        "std_mean": 0.042726315557956696,
+        "mean_std": 1.043416976928711,
+        "std_std": 0.2373294085264206,
+        "mean_rms": 1.0444656610488892,
+        "std_rms": 0.2371385395526886,
+        "mean_total_variation": 0.06436137109994888,
+        "std_total_variation": 0.012318192981183529
+      },
+      "trajectory_index": 12,
+      "reverse_step_from_start": 12,
+      "reverse_step_to_end": 68,
+      "denoising_progress": 0.15
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.426918983459473,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06445801258087158,
+      "std_total_variation": 0.01212145946919918,
+      "low_mode_energy_fractions": {
+        "4": 0.4224524148660368,
+        "8": 0.893792579464243,
+        "16": 0.9956594730930917,
+        "32": 0.9992776710800784,
+        "48": 0.9997940363966813
+      },
+      "summary_stats": {
+        "mean_mean": -0.016141055151820183,
+        "std_mean": 0.04272175952792168,
+        "mean_std": 1.0428922176361084,
+        "std_std": 0.2372562438249588,
+        "mean_rms": 1.0439345836639404,
+        "std_rms": 0.23706772923469543,
+        "mean_total_variation": 0.06445801258087158,
+        "std_total_variation": 0.01212145946919918
+      },
+      "trajectory_index": 13,
+      "reverse_step_from_start": 13,
+      "reverse_step_to_end": 67,
+      "denoising_progress": 0.1625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.428739547729492,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06480734050273895,
+      "std_total_variation": 0.012127603404223919,
+      "low_mode_energy_fractions": {
+        "4": 0.42259247418272583,
+        "8": 0.8939892965423274,
+        "16": 0.9956339378748889,
+        "32": 0.9991940186229378,
+        "48": 0.9997296391583272
+      },
+      "summary_stats": {
+        "mean_mean": -0.015855666249990463,
+        "std_mean": 0.04271072521805763,
+        "mean_std": 1.0424612760543823,
+        "std_std": 0.23724530637264252,
+        "mean_rms": 1.0434987545013428,
+        "std_rms": 0.2370585948228836,
+        "mean_total_variation": 0.06480734050273895,
+        "std_total_variation": 0.012127603404223919
+      },
+      "trajectory_index": 14,
+      "reverse_step_from_start": 14,
+      "reverse_step_to_end": 66,
+      "denoising_progress": 0.175
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.432156562805176,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06505532562732697,
+      "std_total_variation": 0.011893202550709248,
+      "low_mode_energy_fractions": {
+        "4": 0.4226834724719676,
+        "8": 0.8941339060132433,
+        "16": 0.9955976065279843,
+        "32": 0.9991145628575994,
+        "48": 0.9996203037195235
+      },
+      "summary_stats": {
+        "mean_mean": -0.015673762187361717,
+        "std_mean": 0.04269824177026749,
+        "mean_std": 1.0421202182769775,
+        "std_std": 0.23727469146251678,
+        "mean_rms": 1.0431545972824097,
+        "std_rms": 0.23708908259868622,
+        "mean_total_variation": 0.06505532562732697,
+        "std_total_variation": 0.011893202550709248
+      },
+      "trajectory_index": 15,
+      "reverse_step_from_start": 15,
+      "reverse_step_to_end": 65,
+      "denoising_progress": 0.1875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.429536819458008,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06493418663740158,
+      "std_total_variation": 0.011924241669476032,
+      "low_mode_energy_fractions": {
+        "4": 0.42279552770929235,
+        "8": 0.8943744512712165,
+        "16": 0.9957000090881576,
+        "32": 0.9991377714670204,
+        "48": 0.9996097928650458
+      },
+      "summary_stats": {
+        "mean_mean": -0.01555786281824112,
+        "std_mean": 0.04268795624375343,
+        "mean_std": 1.0418310165405273,
+        "std_std": 0.2373296022415161,
+        "mean_rms": 1.042863368988037,
+        "std_rms": 0.23714417219161987,
+        "mean_total_variation": 0.06493418663740158,
+        "std_total_variation": 0.011924241669476032
+      },
+      "trajectory_index": 16,
+      "reverse_step_from_start": 16,
+      "reverse_step_to_end": 64,
+      "denoising_progress": 0.2
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.431707382202148,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06525768339633942,
+      "std_total_variation": 0.01189040020108223,
+      "low_mode_energy_fractions": {
+        "4": 0.4228276157582767,
+        "8": 0.8944929791858366,
+        "16": 0.9957083790735168,
+        "32": 0.9990922493163467,
+        "48": 0.9995648341825407
+      },
+      "summary_stats": {
+        "mean_mean": -0.015490037389099598,
+        "std_mean": 0.0426773726940155,
+        "mean_std": 1.0417661666870117,
+        "std_std": 0.23740527033805847,
+        "mean_rms": 1.0427972078323364,
+        "std_rms": 0.2372196912765503,
+        "mean_total_variation": 0.06525768339633942,
+        "std_total_variation": 0.01189040020108223
+      },
+      "trajectory_index": 17,
+      "reverse_step_from_start": 17,
+      "reverse_step_to_end": 63,
+      "denoising_progress": 0.2125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.433011531829834,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06543406844139099,
+      "std_total_variation": 0.011678298003971577,
+      "low_mode_energy_fractions": {
+        "4": 0.4228418259620776,
+        "8": 0.8945901048212785,
+        "16": 0.995717313957342,
+        "32": 0.9990642371641353,
+        "48": 0.9995197688887777
+      },
+      "summary_stats": {
+        "mean_mean": -0.015482593327760696,
+        "std_mean": 0.042668409645557404,
+        "mean_std": 1.0418236255645752,
+        "std_std": 0.2374906837940216,
+        "mean_rms": 1.0428543090820312,
+        "std_rms": 0.23730413615703583,
+        "mean_total_variation": 0.06543406844139099,
+        "std_total_variation": 0.011678298003971577
+      },
+      "trajectory_index": 18,
+      "reverse_step_from_start": 18,
+      "reverse_step_to_end": 62,
+      "denoising_progress": 0.225
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.43318510055542,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06559823453426361,
+      "std_total_variation": 0.011931794695556164,
+      "low_mode_energy_fractions": {
+        "4": 0.4228633063496461,
+        "8": 0.8947077721167129,
+        "16": 0.9957644297327843,
+        "32": 0.9990767413313867,
+        "48": 0.9994924734257065
+      },
+      "summary_stats": {
+        "mean_mean": -0.015526579692959785,
+        "std_mean": 0.04266858100891113,
+        "mean_std": 1.0419247150421143,
+        "std_std": 0.23758235573768616,
+        "mean_rms": 1.0429565906524658,
+        "std_rms": 0.23739369213581085,
+        "mean_total_variation": 0.06559823453426361,
+        "std_total_variation": 0.011931794695556164
+      },
+      "trajectory_index": 19,
+      "reverse_step_from_start": 19,
+      "reverse_step_to_end": 61,
+      "denoising_progress": 0.2375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.436887741088867,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.0659584328532219,
+      "std_total_variation": 0.011582893319427967,
+      "low_mode_energy_fractions": {
+        "4": 0.4228411337309217,
+        "8": 0.894726920120568,
+        "16": 0.9957291885822843,
+        "32": 0.9990307481757527,
+        "48": 0.9994426749933862
+      },
+      "summary_stats": {
+        "mean_mean": -0.015595341101288795,
+        "std_mean": 0.04268386587500572,
+        "mean_std": 1.0421332120895386,
+        "std_std": 0.23758748173713684,
+        "mean_rms": 1.043167233467102,
+        "std_rms": 0.23739559948444366,
+        "mean_total_variation": 0.0659584328532219,
+        "std_total_variation": 0.011582893319427967
+      },
+      "trajectory_index": 20,
+      "reverse_step_from_start": 20,
+      "reverse_step_to_end": 60,
+      "denoising_progress": 0.25
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.438460350036621,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06613181531429291,
+      "std_total_variation": 0.011875677853822708,
+      "low_mode_energy_fractions": {
+        "4": 0.42282315835699363,
+        "8": 0.8947690126788499,
+        "16": 0.9957514020487762,
+        "32": 0.9990345704567316,
+        "48": 0.999421033787327
+      },
+      "summary_stats": {
+        "mean_mean": -0.015620206482708454,
+        "std_mean": 0.0427144356071949,
+        "mean_std": 1.0423362255096436,
+        "std_std": 0.23765107989311218,
+        "mean_rms": 1.043372392654419,
+        "std_rms": 0.23745597898960114,
+        "mean_total_variation": 0.06613181531429291,
+        "std_total_variation": 0.011875677853822708
+      },
+      "trajectory_index": 21,
+      "reverse_step_from_start": 21,
+      "reverse_step_to_end": 59,
+      "denoising_progress": 0.2625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.440930366516113,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06646838784217834,
+      "std_total_variation": 0.011752133257687092,
+      "low_mode_energy_fractions": {
+        "4": 0.42276661746288513,
+        "8": 0.8947520186644842,
+        "16": 0.9957388866139872,
+        "32": 0.9990128718965586,
+        "48": 0.9994075774517297
+      },
+      "summary_stats": {
+        "mean_mean": -0.015535148791968822,
+        "std_mean": 0.04275111109018326,
+        "mean_std": 1.0426151752471924,
+        "std_std": 0.2375912368297577,
+        "mean_rms": 1.0436517000198364,
+        "std_rms": 0.23739442229270935,
+        "mean_total_variation": 0.06646838784217834,
+        "std_total_variation": 0.011752133257687092
+      },
+      "trajectory_index": 22,
+      "reverse_step_from_start": 22,
+      "reverse_step_to_end": 58,
+      "denoising_progress": 0.275
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.443498134613037,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06668610870838165,
+      "std_total_variation": 0.011429451406002045,
+      "low_mode_energy_fractions": {
+        "4": 0.42268791162205066,
+        "8": 0.894714825393517,
+        "16": 0.995733306873866,
+        "32": 0.9990025696053525,
+        "48": 0.9993885408456588
+      },
+      "summary_stats": {
+        "mean_mean": -0.015329793095588684,
+        "std_mean": 0.04278042912483215,
+        "mean_std": 1.0429141521453857,
+        "std_std": 0.23754370212554932,
+        "mean_rms": 1.0439484119415283,
+        "std_rms": 0.23734748363494873,
+        "mean_total_variation": 0.06668610870838165,
+        "std_total_variation": 0.011429451406002045
+      },
+      "trajectory_index": 23,
+      "reverse_step_from_start": 23,
+      "reverse_step_to_end": 57,
+      "denoising_progress": 0.2875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.44685173034668,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06706099957227707,
+      "std_total_variation": 0.011304685845971107,
+      "low_mode_energy_fractions": {
+        "4": 0.4225808435014757,
+        "8": 0.8946437590805393,
+        "16": 0.9957217971715858,
+        "32": 0.998993675885466,
+        "48": 0.9993573912120598
+      },
+      "summary_stats": {
+        "mean_mean": -0.015071510337293148,
+        "std_mean": 0.042789921164512634,
+        "mean_std": 1.0432499647140503,
+        "std_std": 0.2374526411294937,
+        "mean_rms": 1.0442800521850586,
+        "std_rms": 0.2372591197490692,
+        "mean_total_variation": 0.06706099957227707,
+        "std_total_variation": 0.011304685845971107
+      },
+      "trajectory_index": 24,
+      "reverse_step_from_start": 24,
+      "reverse_step_to_end": 56,
+      "denoising_progress": 0.3
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.447214126586914,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06723813712596893,
+      "std_total_variation": 0.011169898323714733,
+      "low_mode_energy_fractions": {
+        "4": 0.4224803535840613,
+        "8": 0.8945911333662389,
+        "16": 0.9957367617653313,
+        "32": 0.9990131469931007,
+        "48": 0.99936720479366
+      },
+      "summary_stats": {
+        "mean_mean": -0.01482841931283474,
+        "std_mean": 0.04277995973825455,
+        "mean_std": 1.043582558631897,
+        "std_std": 0.23736067116260529,
+        "mean_rms": 1.0446075201034546,
+        "std_rms": 0.23717038333415985,
+        "mean_total_variation": 0.06723813712596893,
+        "std_total_variation": 0.011169898323714733
+      },
+      "trajectory_index": 25,
+      "reverse_step_from_start": 25,
+      "reverse_step_to_end": 55,
+      "denoising_progress": 0.3125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.449066638946533,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.0673360675573349,
+      "std_total_variation": 0.011287985369563103,
+      "low_mode_energy_fractions": {
+        "4": 0.4223768627111786,
+        "8": 0.8945321776207699,
+        "16": 0.9957410987603852,
+        "32": 0.9990185504555091,
+        "48": 0.9993626600397709
+      },
+      "summary_stats": {
+        "mean_mean": -0.014630553312599659,
+        "std_mean": 0.04276793822646141,
+        "mean_std": 1.0438976287841797,
+        "std_std": 0.23727194964885712,
+        "mean_rms": 1.0449182987213135,
+        "std_rms": 0.2370845526456833,
+        "mean_total_variation": 0.0673360675573349,
+        "std_total_variation": 0.011287985369563103
+      },
+      "trajectory_index": 26,
+      "reverse_step_from_start": 26,
+      "reverse_step_to_end": 54,
+      "denoising_progress": 0.325
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.45224666595459,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06738918274641037,
+      "std_total_variation": 0.011258125305175781,
+      "low_mode_energy_fractions": {
+        "4": 0.4222531528827424,
+        "8": 0.8944464095040245,
+        "16": 0.9957265143551753,
+        "32": 0.9990067454129697,
+        "48": 0.9993507000317178
+      },
+      "summary_stats": {
+        "mean_mean": -0.014479320496320724,
+        "std_mean": 0.04275313392281532,
+        "mean_std": 1.0441697835922241,
+        "std_std": 0.2371761053800583,
+        "mean_rms": 1.0451868772506714,
+        "std_rms": 0.23699109256267548,
+        "mean_total_variation": 0.06738918274641037,
+        "std_total_variation": 0.011258125305175781
+      },
+      "trajectory_index": 27,
+      "reverse_step_from_start": 27,
+      "reverse_step_to_end": 53,
+      "denoising_progress": 0.3375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.452284336090088,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.0676594004034996,
+      "std_total_variation": 0.011162391863763332,
+      "low_mode_energy_fractions": {
+        "4": 0.4221410347167759,
+        "8": 0.8943876850685877,
+        "16": 0.9957471537107718,
+        "32": 0.9990308407614618,
+        "48": 0.9993706327008914
+      },
+      "summary_stats": {
+        "mean_mean": -0.014353271573781967,
+        "std_mean": 0.04273884370923042,
+        "mean_std": 1.0443806648254395,
+        "std_std": 0.23707690834999084,
+        "mean_rms": 1.045394778251648,
+        "std_rms": 0.2368941605091095,
+        "mean_total_variation": 0.0676594004034996,
+        "std_total_variation": 0.011162391863763332
+      },
+      "trajectory_index": 28,
+      "reverse_step_from_start": 28,
+      "reverse_step_to_end": 52,
+      "denoising_progress": 0.35
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.453025817871094,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.0676347017288208,
+      "std_total_variation": 0.011234543286263943,
+      "low_mode_energy_fractions": {
+        "4": 0.4220364148037611,
+        "8": 0.8943377025414256,
+        "16": 0.9957730890924541,
+        "32": 0.9990615853296166,
+        "48": 0.9993925403708626
+      },
+      "summary_stats": {
+        "mean_mean": -0.014246919192373753,
+        "std_mean": 0.042725469917058945,
+        "mean_std": 1.0446059703826904,
+        "std_std": 0.23698391020298004,
+        "mean_rms": 1.0456173419952393,
+        "std_rms": 0.23680295050144196,
+        "mean_total_variation": 0.0676347017288208,
+        "std_total_variation": 0.011234543286263943
+      },
+      "trajectory_index": 29,
+      "reverse_step_from_start": 29,
+      "reverse_step_to_end": 51,
+      "denoising_progress": 0.3625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.456325054168701,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06789027154445648,
+      "std_total_variation": 0.01146045420318842,
+      "low_mode_energy_fractions": {
+        "4": 0.42193021963726524,
+        "8": 0.8942626255925251,
+        "16": 0.9957623244710679,
+        "32": 0.9990551731215153,
+        "48": 0.9993800318639366
+      },
+      "summary_stats": {
+        "mean_mean": -0.014136811718344688,
+        "std_mean": 0.042711980640888214,
+        "mean_std": 1.0449352264404297,
+        "std_std": 0.23691821098327637,
+        "mean_rms": 1.0459439754486084,
+        "std_rms": 0.2367391288280487,
+        "mean_total_variation": 0.06789027154445648,
+        "std_total_variation": 0.01146045420318842
+      },
+      "trajectory_index": 30,
+      "reverse_step_from_start": 30,
+      "reverse_step_to_end": 50,
+      "denoising_progress": 0.375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.454188823699951,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06759420037269592,
+      "std_total_variation": 0.01155829057097435,
+      "low_mode_energy_fractions": {
+        "4": 0.4218647840527432,
+        "8": 0.8942541472861472,
+        "16": 0.9958037187394604,
+        "32": 0.9990977855451778,
+        "48": 0.9994158912387208
+      },
+      "summary_stats": {
+        "mean_mean": -0.013984493911266327,
+        "std_mean": 0.04270070046186447,
+        "mean_std": 1.0453203916549683,
+        "std_std": 0.23692987859249115,
+        "mean_rms": 1.0463255643844604,
+        "std_rms": 0.23675329983234406,
+        "mean_total_variation": 0.06759420037269592,
+        "std_total_variation": 0.01155829057097435
+      },
+      "trajectory_index": 31,
+      "reverse_step_from_start": 31,
+      "reverse_step_to_end": 49,
+      "denoising_progress": 0.3875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.454150676727295,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06791607290506363,
+      "std_total_variation": 0.011311965994536877,
+      "low_mode_energy_fractions": {
+        "4": 0.42181876113133715,
+        "8": 0.8942548845404512,
+        "16": 0.9958241184560571,
+        "32": 0.999119014952734,
+        "48": 0.9994311684892183
+      },
+      "summary_stats": {
+        "mean_mean": -0.013775700703263283,
+        "std_mean": 0.04268929362297058,
+        "mean_std": 1.0457627773284912,
+        "std_std": 0.23697586357593536,
+        "mean_rms": 1.0467636585235596,
+        "std_rms": 0.2368025779724121,
+        "mean_total_variation": 0.06791607290506363,
+        "std_total_variation": 0.011311965994536877
+      },
+      "trajectory_index": 32,
+      "reverse_step_from_start": 32,
+      "reverse_step_to_end": 48,
+      "denoising_progress": 0.4
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.4538726806640625,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06791961938142776,
+      "std_total_variation": 0.01157903391867876,
+      "low_mode_energy_fractions": {
+        "4": 0.42179120489008104,
+        "8": 0.8942651616265015,
+        "16": 0.9958382069068641,
+        "32": 0.9991339507738654,
+        "48": 0.9994394205546417
+      },
+      "summary_stats": {
+        "mean_mean": -0.013522446155548096,
+        "std_mean": 0.04267576336860657,
+        "mean_std": 1.0462284088134766,
+        "std_std": 0.23705990612506866,
+        "mean_rms": 1.0472241640090942,
+        "std_rms": 0.23689055442810059,
+        "mean_total_variation": 0.06791961938142776,
+        "std_total_variation": 0.01157903391867876
+      },
+      "trajectory_index": 33,
+      "reverse_step_from_start": 33,
+      "reverse_step_to_end": 47,
+      "denoising_progress": 0.4125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.4533796310424805,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06795370578765869,
+      "std_total_variation": 0.011179814115166664,
+      "low_mode_energy_fractions": {
+        "4": 0.4217478036842066,
+        "8": 0.8942818714784352,
+        "16": 0.9958632849726458,
+        "32": 0.9991585851998608,
+        "48": 0.9994605812043803
+      },
+      "summary_stats": {
+        "mean_mean": -0.013251328840851784,
+        "std_mean": 0.04266180843114853,
+        "mean_std": 1.0467162132263184,
+        "std_std": 0.23708344995975494,
+        "mean_rms": 1.0477064847946167,
+        "std_rms": 0.23691821098327637,
+        "mean_total_variation": 0.06795370578765869,
+        "std_total_variation": 0.011179814115166664
+      },
+      "trajectory_index": 34,
+      "reverse_step_from_start": 34,
+      "reverse_step_to_end": 46,
+      "denoising_progress": 0.425
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.4537177085876465,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06777481734752655,
+      "std_total_variation": 0.011307952925562859,
+      "low_mode_energy_fractions": {
+        "4": 0.4217004636181204,
+        "8": 0.8942652609050478,
+        "16": 0.9958623329035928,
+        "32": 0.9991578930419919,
+        "48": 0.9994582400511601
+      },
+      "summary_stats": {
+        "mean_mean": -0.012973642908036709,
+        "std_mean": 0.04264668747782707,
+        "mean_std": 1.0472838878631592,
+        "std_std": 0.2370724231004715,
+        "mean_rms": 1.0482685565948486,
+        "std_rms": 0.23691141605377197,
+        "mean_total_variation": 0.06777481734752655,
+        "std_total_variation": 0.011307952925562859
+      },
+      "trajectory_index": 35,
+      "reverse_step_from_start": 35,
+      "reverse_step_to_end": 45,
+      "denoising_progress": 0.4375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.456072807312012,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06822016090154648,
+      "std_total_variation": 0.011296671815216541,
+      "low_mode_energy_fractions": {
+        "4": 0.42162052891859464,
+        "8": 0.8942254579980019,
+        "16": 0.9958577024431544,
+        "32": 0.9991556200758468,
+        "48": 0.9994547464844398
+      },
+      "summary_stats": {
+        "mean_mean": -0.012697621248662472,
+        "std_mean": 0.04262562841176987,
+        "mean_std": 1.0478403568267822,
+        "std_std": 0.23700754344463348,
+        "mean_rms": 1.0488193035125732,
+        "std_rms": 0.23685100674629211,
+        "mean_total_variation": 0.06822016090154648,
+        "std_total_variation": 0.011296671815216541
+      },
+      "trajectory_index": 36,
+      "reverse_step_from_start": 36,
+      "reverse_step_to_end": 44,
+      "denoising_progress": 0.45
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.455475807189941,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06836702674627304,
+      "std_total_variation": 0.011172126978635788,
+      "low_mode_energy_fractions": {
+        "4": 0.42157579642362314,
+        "8": 0.8942043376938564,
+        "16": 0.9958805434876334,
+        "32": 0.9991822280792466,
+        "48": 0.9994784102752867
+      },
+      "summary_stats": {
+        "mean_mean": -0.012447217479348183,
+        "std_mean": 0.042595308274030685,
+        "mean_std": 1.0483647584915161,
+        "std_std": 0.23687580227851868,
+        "mean_rms": 1.0493378639221191,
+        "std_rms": 0.23672376573085785,
+        "mean_total_variation": 0.06836702674627304,
+        "std_total_variation": 0.011172126978635788
+      },
+      "trajectory_index": 37,
+      "reverse_step_from_start": 37,
+      "reverse_step_to_end": 43,
+      "denoising_progress": 0.4625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.457237243652344,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.0682782232761383,
+      "std_total_variation": 0.011275772005319595,
+      "low_mode_energy_fractions": {
+        "4": 0.42150418737465695,
+        "8": 0.8941513672806941,
+        "16": 0.9958802093054211,
+        "32": 0.999186007021114,
+        "48": 0.9994796086368701
+      },
+      "summary_stats": {
+        "mean_mean": -0.012242062948644161,
+        "std_mean": 0.042556654661893845,
+        "mean_std": 1.0488125085830688,
+        "std_std": 0.23666773736476898,
+        "mean_rms": 1.049780249595642,
+        "std_rms": 0.23651985824108124,
+        "mean_total_variation": 0.0682782232761383,
+        "std_total_variation": 0.011275772005319595
+      },
+      "trajectory_index": 38,
+      "reverse_step_from_start": 38,
+      "reverse_step_to_end": 42,
+      "denoising_progress": 0.475
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.457808494567871,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06852064281702042,
+      "std_total_variation": 0.010996336117386818,
+      "low_mode_energy_fractions": {
+        "4": 0.4214418532770543,
+        "8": 0.8941017024769221,
+        "16": 0.995886081191634,
+        "32": 0.9991968273961908,
+        "48": 0.9994895542803616
+      },
+      "summary_stats": {
+        "mean_mean": -0.012087073177099228,
+        "std_mean": 0.04251328855752945,
+        "mean_std": 1.0491645336151123,
+        "std_std": 0.2364112287759781,
+        "mean_rms": 1.0501275062561035,
+        "std_rms": 0.2362668812274933,
+        "mean_total_variation": 0.06852064281702042,
+        "std_total_variation": 0.010996336117386818
+      },
+      "trajectory_index": 39,
+      "reverse_step_from_start": 39,
+      "reverse_step_to_end": 41,
+      "denoising_progress": 0.4875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.456426620483398,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06833436340093613,
+      "std_total_variation": 0.011562191881239414,
+      "low_mode_energy_fractions": {
+        "4": 0.421392402823984,
+        "8": 0.8940643963961518,
+        "16": 0.9959058773482888,
+        "32": 0.9992217196878486,
+        "48": 0.9995134076705712
+      },
+      "summary_stats": {
+        "mean_mean": -0.011982467025518417,
+        "std_mean": 0.042468197643756866,
+        "mean_std": 1.049451231956482,
+        "std_std": 0.23609960079193115,
+        "mean_rms": 1.050410270690918,
+        "std_rms": 0.23595821857452393,
+        "mean_total_variation": 0.06833436340093613,
+        "std_total_variation": 0.011562191881239414
+      },
+      "trajectory_index": 40,
+      "reverse_step_from_start": 40,
+      "reverse_step_to_end": 40,
+      "denoising_progress": 0.5
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.457775592803955,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06832746416330338,
+      "std_total_variation": 0.011253321543335915,
+      "low_mode_energy_fractions": {
+        "4": 0.42133649715934207,
+        "8": 0.8940127197320343,
+        "16": 0.9959047438884217,
+        "32": 0.999225938712523,
+        "48": 0.9995172012477099
+      },
+      "summary_stats": {
+        "mean_mean": -0.011916760355234146,
+        "std_mean": 0.042425595223903656,
+        "mean_std": 1.0497334003448486,
+        "std_std": 0.23584185540676117,
+        "mean_rms": 1.0506891012191772,
+        "std_rms": 0.23570293188095093,
+        "mean_total_variation": 0.06832746416330338,
+        "std_total_variation": 0.011253321543335915
+      },
+      "trajectory_index": 41,
+      "reverse_step_from_start": 41,
+      "reverse_step_to_end": 39,
+      "denoising_progress": 0.5125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.4584760665893555,
+      "dominant_mode": 6,
+      "mean_total_variation": 0.06841929256916046,
+      "std_total_variation": 0.011185555718839169,
+      "low_mode_energy_fractions": {
+        "4": 0.42128407616973584,
+        "8": 0.893967391941026,
+        "16": 0.9959041081616333,
+        "32": 0.9992307229087758,
+        "48": 0.9995212313694879
+      },
+      "summary_stats": {
+        "mean_mean": -0.011871101334691048,
+        "std_mean": 0.04238465055823326,
+        "mean_std": 1.0500452518463135,
+        "std_std": 0.2356240600347519,
+        "mean_rms": 1.0509980916976929,
+        "std_rms": 0.23548710346221924,
+        "mean_total_variation": 0.06841929256916046,
+        "std_total_variation": 0.011185555718839169
+      },
+      "trajectory_index": 42,
+      "reverse_step_from_start": 42,
+      "reverse_step_to_end": 38,
+      "denoising_progress": 0.525
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.459815979003906,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06859468668699265,
+      "std_total_variation": 0.011117121204733849,
+      "low_mode_energy_fractions": {
+        "4": 0.4212353741854347,
+        "8": 0.893931285839126,
+        "16": 0.9959027792899411,
+        "32": 0.999234172032735,
+        "48": 0.9995250551876833
+      },
+      "summary_stats": {
+        "mean_mean": -0.011831317096948624,
+        "std_mean": 0.042345352470874786,
+        "mean_std": 1.0503462553024292,
+        "std_std": 0.23546840250492096,
+        "mean_rms": 1.0512964725494385,
+        "std_rms": 0.2353331744670868,
+        "mean_total_variation": 0.06859468668699265,
+        "std_total_variation": 0.011117121204733849
+      },
+      "trajectory_index": 43,
+      "reverse_step_from_start": 43,
+      "reverse_step_to_end": 37,
+      "denoising_progress": 0.5375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.45767879486084,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06845444440841675,
+      "std_total_variation": 0.01135329157114029,
+      "low_mode_energy_fractions": {
+        "4": 0.42121884166725615,
+        "8": 0.893929302834246,
+        "16": 0.9959223006121837,
+        "32": 0.9992577040921038,
+        "48": 0.999547846310045
+      },
+      "summary_stats": {
+        "mean_mean": -0.011797178536653519,
+        "std_mean": 0.0423092395067215,
+        "mean_std": 1.050609827041626,
+        "std_std": 0.2353593111038208,
+        "mean_rms": 1.0515575408935547,
+        "std_rms": 0.23522546887397766,
+        "mean_total_variation": 0.06845444440841675,
+        "std_total_variation": 0.01135329157114029
+      },
+      "trajectory_index": 44,
+      "reverse_step_from_start": 44,
+      "reverse_step_to_end": 36,
+      "denoising_progress": 0.55
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.457846641540527,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06832852959632874,
+      "std_total_variation": 0.011439716443419456,
+      "low_mode_energy_fractions": {
+        "4": 0.4212041109751892,
+        "8": 0.8939207689528907,
+        "16": 0.9959290487840922,
+        "32": 0.9992673560368467,
+        "48": 0.9995571706540123
+      },
+      "summary_stats": {
+        "mean_mean": -0.011788740754127502,
+        "std_mean": 0.04227923974394798,
+        "mean_std": 1.050868034362793,
+        "std_std": 0.23525382578372955,
+        "mean_rms": 1.0518139600753784,
+        "std_rms": 0.2351209819316864,
+        "mean_total_variation": 0.06832852959632874,
+        "std_total_variation": 0.011439716443419456
+      },
+      "trajectory_index": 45,
+      "reverse_step_from_start": 45,
+      "reverse_step_to_end": 35,
+      "denoising_progress": 0.5625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.457903861999512,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06820983439683914,
+      "std_total_variation": 0.011302427388727665,
+      "low_mode_energy_fractions": {
+        "4": 0.4212117152621151,
+        "8": 0.8939048042635269,
+        "16": 0.9959289866245752,
+        "32": 0.999270073292191,
+        "48": 0.9995594385595785
+      },
+      "summary_stats": {
+        "mean_mean": -0.011815959587693214,
+        "std_mean": 0.04225538298487663,
+        "mean_std": 1.051172137260437,
+        "std_std": 0.23510479927062988,
+        "mean_rms": 1.0521169900894165,
+        "std_rms": 0.23497232794761658,
+        "mean_total_variation": 0.06820983439683914,
+        "std_total_variation": 0.011302427388727665
+      },
+      "trajectory_index": 46,
+      "reverse_step_from_start": 46,
+      "reverse_step_to_end": 34,
+      "denoising_progress": 0.575
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.457407474517822,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.0682072639465332,
+      "std_total_variation": 0.011249999515712261,
+      "low_mode_energy_fractions": {
+        "4": 0.42118513940319574,
+        "8": 0.8938826725483916,
+        "16": 0.9959365940104672,
+        "32": 0.9992816678266341,
+        "48": 0.9995706001795522
+      },
+      "summary_stats": {
+        "mean_mean": -0.01186079066246748,
+        "std_mean": 0.04223489388823509,
+        "mean_std": 1.0514439344406128,
+        "std_std": 0.23496170341968536,
+        "mean_rms": 1.0523881912231445,
+        "std_rms": 0.23482921719551086,
+        "mean_total_variation": 0.0682072639465332,
+        "std_total_variation": 0.011249999515712261
+      },
+      "trajectory_index": 47,
+      "reverse_step_from_start": 47,
+      "reverse_step_to_end": 33,
+      "denoising_progress": 0.5875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.457102298736572,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06815854460000992,
+      "std_total_variation": 0.011491353623569012,
+      "low_mode_energy_fractions": {
+        "4": 0.4211546800632688,
+        "8": 0.8938551522629519,
+        "16": 0.995941827393198,
+        "32": 0.9992912853930691,
+        "48": 0.9995805106455289
+      },
+      "summary_stats": {
+        "mean_mean": -0.011899678036570549,
+        "std_mean": 0.042215943336486816,
+        "mean_std": 1.0516974925994873,
+        "std_std": 0.2348310500383377,
+        "mean_rms": 1.0526412725448608,
+        "std_rms": 0.2346985787153244,
+        "mean_total_variation": 0.06815854460000992,
+        "std_total_variation": 0.011491353623569012
+      },
+      "trajectory_index": 48,
+      "reverse_step_from_start": 48,
+      "reverse_step_to_end": 32,
+      "denoising_progress": 0.6
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.456770896911621,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06833157688379288,
+      "std_total_variation": 0.011453894898295403,
+      "low_mode_energy_fractions": {
+        "4": 0.4211341944650082,
+        "8": 0.8938305620536681,
+        "16": 0.9959451709330871,
+        "32": 0.9992988390274148,
+        "48": 0.9995883599082631
+      },
+      "summary_stats": {
+        "mean_mean": -0.011928883381187916,
+        "std_mean": 0.042198870331048965,
+        "mean_std": 1.051943063735962,
+        "std_std": 0.23471075296401978,
+        "mean_rms": 1.0528861284255981,
+        "std_rms": 0.23457841575145721,
+        "mean_total_variation": 0.06833157688379288,
+        "std_total_variation": 0.011453894898295403
+      },
+      "trajectory_index": 49,
+      "reverse_step_from_start": 49,
+      "reverse_step_to_end": 31,
+      "denoising_progress": 0.6125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.455843448638916,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06834834814071655,
+      "std_total_variation": 0.011247328482568264,
+      "low_mode_energy_fractions": {
+        "4": 0.42111871143044466,
+        "8": 0.893819162513357,
+        "16": 0.9959558613434664,
+        "32": 0.9993125097419203,
+        "48": 0.999601515776227
+      },
+      "summary_stats": {
+        "mean_mean": -0.01195734366774559,
+        "std_mean": 0.042182616889476776,
+        "mean_std": 1.0521641969680786,
+        "std_std": 0.2346218377351761,
+        "mean_rms": 1.0531067848205566,
+        "std_rms": 0.2344895899295807,
+        "mean_total_variation": 0.06834834814071655,
+        "std_total_variation": 0.011247328482568264
+      },
+      "trajectory_index": 50,
+      "reverse_step_from_start": 50,
+      "reverse_step_to_end": 30,
+      "denoising_progress": 0.625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.453634738922119,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06803088635206223,
+      "std_total_variation": 0.011140227317810059,
+      "low_mode_energy_fractions": {
+        "4": 0.42110785302965403,
+        "8": 0.8938194984197133,
+        "16": 0.9959739340743222,
+        "32": 0.9993330158290752,
+        "48": 0.9996216157335782
+      },
+      "summary_stats": {
+        "mean_mean": -0.01199654396623373,
+        "std_mean": 0.042167577892541885,
+        "mean_std": 1.0523724555969238,
+        "std_std": 0.23453868925571442,
+        "mean_rms": 1.0533146858215332,
+        "std_rms": 0.23440629243850708,
+        "mean_total_variation": 0.06803088635206223,
+        "std_total_variation": 0.011140227317810059
+      },
+      "trajectory_index": 51,
+      "reverse_step_from_start": 51,
+      "reverse_step_to_end": 29,
+      "denoising_progress": 0.6375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.453249454498291,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06788609176874161,
+      "std_total_variation": 0.011216383427381516,
+      "low_mode_energy_fractions": {
+        "4": 0.42109339947206914,
+        "8": 0.893804467434983,
+        "16": 0.9959776792001127,
+        "32": 0.9993390629554304,
+        "48": 0.9996275704699306
+      },
+      "summary_stats": {
+        "mean_mean": -0.012051187455654144,
+        "std_mean": 0.04215526580810547,
+        "mean_std": 1.052570104598999,
+        "std_std": 0.23444664478302002,
+        "mean_rms": 1.0535123348236084,
+        "std_rms": 0.23431380093097687,
+        "mean_total_variation": 0.06788609176874161,
+        "std_total_variation": 0.011216383427381516
+      },
+      "trajectory_index": 52,
+      "reverse_step_from_start": 52,
+      "reverse_step_to_end": 28,
+      "denoising_progress": 0.65
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.452136516571045,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06795219331979752,
+      "std_total_variation": 0.011181725189089775,
+      "low_mode_energy_fractions": {
+        "4": 0.421087618106085,
+        "8": 0.8937934135115521,
+        "16": 0.9959861095180538,
+        "32": 0.9993500667276423,
+        "48": 0.9996387099520316
+      },
+      "summary_stats": {
+        "mean_mean": -0.01211851928383112,
+        "std_mean": 0.04214528575539589,
+        "mean_std": 1.0527279376983643,
+        "std_std": 0.2343290001153946,
+        "mean_rms": 1.0536705255508423,
+        "std_rms": 0.23419560492038727,
+        "mean_total_variation": 0.06795219331979752,
+        "std_total_variation": 0.011181725189089775
+      },
+      "trajectory_index": 53,
+      "reverse_step_from_start": 53,
+      "reverse_step_to_end": 27,
+      "denoising_progress": 0.6625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.451627731323242,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.0680474266409874,
+      "std_total_variation": 0.011524133384227753,
+      "low_mode_energy_fractions": {
+        "4": 0.4210794382259383,
+        "8": 0.8937811448910281,
+        "16": 0.9959936272063006,
+        "32": 0.9993600811566459,
+        "48": 0.999648581738302
+      },
+      "summary_stats": {
+        "mean_mean": -0.01218901202082634,
+        "std_mean": 0.04213656112551689,
+        "mean_std": 1.0528253316879272,
+        "std_std": 0.23423679172992706,
+        "mean_rms": 1.053768515586853,
+        "std_rms": 0.2341027557849884,
+        "mean_total_variation": 0.0680474266409874,
+        "std_total_variation": 0.011524133384227753
+      },
+      "trajectory_index": 54,
+      "reverse_step_from_start": 54,
+      "reverse_step_to_end": 26,
+      "denoising_progress": 0.675
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.449960708618164,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06752273440361023,
+      "std_total_variation": 0.011620631441473961,
+      "low_mode_energy_fractions": {
+        "4": 0.42107392745350763,
+        "8": 0.8937785142903906,
+        "16": 0.9960073855848115,
+        "32": 0.9993757032672518,
+        "48": 0.9996640684138383
+      },
+      "summary_stats": {
+        "mean_mean": -0.01225794106721878,
+        "std_mean": 0.04212767630815506,
+        "mean_std": 1.052905797958374,
+        "std_std": 0.23415890336036682,
+        "mean_rms": 1.0538495779037476,
+        "std_rms": 0.2340242862701416,
+        "mean_total_variation": 0.06752273440361023,
+        "std_total_variation": 0.011620631441473961
+      },
+      "trajectory_index": 55,
+      "reverse_step_from_start": 55,
+      "reverse_step_to_end": 25,
+      "denoising_progress": 0.6875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.449477195739746,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06732218712568283,
+      "std_total_variation": 0.011654759757220745,
+      "low_mode_energy_fractions": {
+        "4": 0.4210677162439004,
+        "8": 0.8937733130004593,
+        "16": 0.9960109519323901,
+        "32": 0.9993803996412086,
+        "48": 0.9996690282665815
+      },
+      "summary_stats": {
+        "mean_mean": -0.01232566125690937,
+        "std_mean": 0.04211738705635071,
+        "mean_std": 1.0529993772506714,
+        "std_std": 0.23411063849925995,
+        "mean_rms": 1.053943395614624,
+        "std_rms": 0.23397541046142578,
+        "mean_total_variation": 0.06732218712568283,
+        "std_total_variation": 0.011654759757220745
+      },
+      "trajectory_index": 56,
+      "reverse_step_from_start": 56,
+      "reverse_step_to_end": 24,
+      "denoising_progress": 0.7
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.4472479820251465,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06719738990068436,
+      "std_total_variation": 0.0115745784714818,
+      "low_mode_energy_fractions": {
+        "4": 0.4210725894267671,
+        "8": 0.8937882522725358,
+        "16": 0.9960267951007639,
+        "32": 0.9993963289272061,
+        "48": 0.9996846143336445
+      },
+      "summary_stats": {
+        "mean_mean": -0.01239926740527153,
+        "std_mean": 0.042106881737709045,
+        "mean_std": 1.0530729293823242,
+        "std_std": 0.23409242928028107,
+        "mean_rms": 1.0540175437927246,
+        "std_rms": 0.23395656049251556,
+        "mean_total_variation": 0.06719738990068436,
+        "std_total_variation": 0.0115745784714818
+      },
+      "trajectory_index": 57,
+      "reverse_step_from_start": 57,
+      "reverse_step_to_end": 23,
+      "denoising_progress": 0.7125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.4466552734375,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06728615611791611,
+      "std_total_variation": 0.011249874718487263,
+      "low_mode_energy_fractions": {
+        "4": 0.4210783568903871,
+        "8": 0.893800516649175,
+        "16": 0.9960330038699609,
+        "32": 0.9994017348156595,
+        "48": 0.9996899777749239
+      },
+      "summary_stats": {
+        "mean_mean": -0.01249055378139019,
+        "std_mean": 0.04209873080253601,
+        "mean_std": 1.0531563758850098,
+        "std_std": 0.23408013582229614,
+        "mean_rms": 1.054101824760437,
+        "std_rms": 0.23394332826137543,
+        "mean_total_variation": 0.06728615611791611,
+        "std_total_variation": 0.011249874718487263
+      },
+      "trajectory_index": 58,
+      "reverse_step_from_start": 58,
+      "reverse_step_to_end": 22,
+      "denoising_progress": 0.725
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.444852828979492,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.0671616718173027,
+      "std_total_variation": 0.011400207877159119,
+      "low_mode_energy_fractions": {
+        "4": 0.4210885024176913,
+        "8": 0.8938174638721358,
+        "16": 0.9960443448044812,
+        "32": 0.9994121519338821,
+        "48": 0.999700248603503
+      },
+      "summary_stats": {
+        "mean_mean": -0.012607318349182606,
+        "std_mean": 0.04209355264902115,
+        "mean_std": 1.0532441139221191,
+        "std_std": 0.234060600399971,
+        "mean_rms": 1.0541908740997314,
+        "std_rms": 0.23392246663570404,
+        "mean_total_variation": 0.0671616718173027,
+        "std_total_variation": 0.011400207877159119
+      },
+      "trajectory_index": 59,
+      "reverse_step_from_start": 59,
+      "reverse_step_to_end": 21,
+      "denoising_progress": 0.7375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.443415641784668,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06715313345193863,
+      "std_total_variation": 0.011560364626348019,
+      "low_mode_energy_fractions": {
+        "4": 0.42111224937472735,
+        "8": 0.8938325442720035,
+        "16": 0.996054557059172,
+        "32": 0.999421543561787,
+        "48": 0.9997092896076555
+      },
+      "summary_stats": {
+        "mean_mean": -0.012744911015033722,
+        "std_mean": 0.04209047555923462,
+        "mean_std": 1.0533373355865479,
+        "std_std": 0.23401397466659546,
+        "mean_rms": 1.054286003112793,
+        "std_rms": 0.23387423157691956,
+        "mean_total_variation": 0.06715313345193863,
+        "std_total_variation": 0.011560364626348019
+      },
+      "trajectory_index": 60,
+      "reverse_step_from_start": 60,
+      "reverse_step_to_end": 20,
+      "denoising_progress": 0.75
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.442688941955566,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06699828803539276,
+      "std_total_variation": 0.011475701816380024,
+      "low_mode_energy_fractions": {
+        "4": 0.4211196433918857,
+        "8": 0.893841222925041,
+        "16": 0.9960612852486762,
+        "32": 0.9994275587388509,
+        "48": 0.9997151591153682
+      },
+      "summary_stats": {
+        "mean_mean": -0.01289282739162445,
+        "std_mean": 0.04208898916840553,
+        "mean_std": 1.053425669670105,
+        "std_std": 0.23398536443710327,
+        "mean_rms": 1.0543763637542725,
+        "std_rms": 0.23384393751621246,
+        "mean_total_variation": 0.06699828803539276,
+        "std_total_variation": 0.011475701816380024
+      },
+      "trajectory_index": 61,
+      "reverse_step_from_start": 61,
+      "reverse_step_to_end": 19,
+      "denoising_progress": 0.7625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.44114351272583,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06672325730323792,
+      "std_total_variation": 0.011601381003856659,
+      "low_mode_energy_fractions": {
+        "4": 0.42112823348890216,
+        "8": 0.8938539288274788,
+        "16": 0.9960734819370972,
+        "32": 0.9994385871115787,
+        "48": 0.9997260378678818
+      },
+      "summary_stats": {
+        "mean_mean": -0.013043076731264591,
+        "std_mean": 0.042089398950338364,
+        "mean_std": 1.05351984500885,
+        "std_std": 0.23396404087543488,
+        "mean_rms": 1.054472804069519,
+        "std_rms": 0.2338208109140396,
+        "mean_total_variation": 0.06672325730323792,
+        "std_total_variation": 0.011601381003856659
+      },
+      "trajectory_index": 62,
+      "reverse_step_from_start": 62,
+      "reverse_step_to_end": 18,
+      "denoising_progress": 0.775
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.440311431884766,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06668280065059662,
+      "std_total_variation": 0.011412134394049644,
+      "low_mode_energy_fractions": {
+        "4": 0.42113199227469145,
+        "8": 0.8938639497315513,
+        "16": 0.9960797246612413,
+        "32": 0.9994436094158532,
+        "48": 0.9997304887328352
+      },
+      "summary_stats": {
+        "mean_mean": -0.013191765174269676,
+        "std_mean": 0.04209123179316521,
+        "mean_std": 1.0536385774612427,
+        "std_std": 0.23394668102264404,
+        "mean_rms": 1.054593563079834,
+        "std_rms": 0.23380160331726074,
+        "mean_total_variation": 0.06668280065059662,
+        "std_total_variation": 0.011412134394049644
+      },
+      "trajectory_index": 63,
+      "reverse_step_from_start": 63,
+      "reverse_step_to_end": 17,
+      "denoising_progress": 0.7875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.43959379196167,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06673179566860199,
+      "std_total_variation": 0.011402548290789127,
+      "low_mode_energy_fractions": {
+        "4": 0.4211369724574414,
+        "8": 0.8938758700319239,
+        "16": 0.9960868864424864,
+        "32": 0.9994492428007802,
+        "48": 0.9997358571741131
+      },
+      "summary_stats": {
+        "mean_mean": -0.013339798897504807,
+        "std_mean": 0.042094748467206955,
+        "mean_std": 1.0537580251693726,
+        "std_std": 0.23392681777477264,
+        "mean_rms": 1.0547153949737549,
+        "std_rms": 0.23377980291843414,
+        "mean_total_variation": 0.06673179566860199,
+        "std_total_variation": 0.011402548290789127
+      },
+      "trajectory_index": 64,
+      "reverse_step_from_start": 64,
+      "reverse_step_to_end": 16,
+      "denoising_progress": 0.8
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.438573837280273,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.0667235478758812,
+      "std_total_variation": 0.011417008005082607,
+      "low_mode_energy_fractions": {
+        "4": 0.42114017025569195,
+        "8": 0.8938884397224611,
+        "16": 0.9960955710420106,
+        "32": 0.9994568132862306,
+        "48": 0.999743163266567
+      },
+      "summary_stats": {
+        "mean_mean": -0.013489735312759876,
+        "std_mean": 0.0420992374420166,
+        "mean_std": 1.0538766384124756,
+        "std_std": 0.23390690982341766,
+        "mean_rms": 1.054836392402649,
+        "std_rms": 0.233757883310318,
+        "mean_total_variation": 0.0667235478758812,
+        "std_total_variation": 0.011417008005082607
+      },
+      "trajectory_index": 65,
+      "reverse_step_from_start": 65,
+      "reverse_step_to_end": 15,
+      "denoising_progress": 0.8125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.437083721160889,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06647461652755737,
+      "std_total_variation": 0.01156777236610651,
+      "low_mode_energy_fractions": {
+        "4": 0.4211416757067194,
+        "8": 0.8939024695297045,
+        "16": 0.9961062344457916,
+        "32": 0.999466326335269,
+        "48": 0.9997521026099164
+      },
+      "summary_stats": {
+        "mean_mean": -0.013641828671097755,
+        "std_mean": 0.04210451990365982,
+        "mean_std": 1.0539991855621338,
+        "std_std": 0.23389552533626556,
+        "mean_rms": 1.0549615621566772,
+        "std_rms": 0.23374444246292114,
+        "mean_total_variation": 0.06647461652755737,
+        "std_total_variation": 0.01156777236610651
+      },
+      "trajectory_index": 66,
+      "reverse_step_from_start": 66,
+      "reverse_step_to_end": 14,
+      "denoising_progress": 0.825
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.436196327209473,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06655237078666687,
+      "std_total_variation": 0.011723563075065613,
+      "low_mode_energy_fractions": {
+        "4": 0.42113888160736784,
+        "8": 0.893914329298418,
+        "16": 0.9961139134759314,
+        "32": 0.9994726681643462,
+        "48": 0.9997582807226426
+      },
+      "summary_stats": {
+        "mean_mean": -0.013795167207717896,
+        "std_mean": 0.04211059585213661,
+        "mean_std": 1.0541200637817383,
+        "std_std": 0.233879953622818,
+        "mean_rms": 1.0550850629806519,
+        "std_rms": 0.23372681438922882,
+        "mean_total_variation": 0.06655237078666687,
+        "std_total_variation": 0.011723563075065613
+      },
+      "trajectory_index": 67,
+      "reverse_step_from_start": 67,
+      "reverse_step_to_end": 13,
+      "denoising_progress": 0.8375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.434864521026611,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06638018786907196,
+      "std_total_variation": 0.011628708802163601,
+      "low_mode_energy_fractions": {
+        "4": 0.4211441031722865,
+        "8": 0.8939287485787887,
+        "16": 0.9961236908015734,
+        "32": 0.9994813216601789,
+        "48": 0.9997665845408952
+      },
+      "summary_stats": {
+        "mean_mean": -0.013950593769550323,
+        "std_mean": 0.04211823269724846,
+        "mean_std": 1.0542054176330566,
+        "std_std": 0.23386424779891968,
+        "mean_rms": 1.0551731586456299,
+        "std_rms": 0.2337089627981186,
+        "mean_total_variation": 0.06638018786907196,
+        "std_total_variation": 0.011628708802163601
+      },
+      "trajectory_index": 68,
+      "reverse_step_from_start": 68,
+      "reverse_step_to_end": 12,
+      "denoising_progress": 0.85
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.4336442947387695,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06628856062889099,
+      "std_total_variation": 0.011616925708949566,
+      "low_mode_energy_fractions": {
+        "4": 0.4211523844784644,
+        "8": 0.8939465962219726,
+        "16": 0.9961326989609843,
+        "32": 0.9994889317182977,
+        "48": 0.9997736522666103
+      },
+      "summary_stats": {
+        "mean_mean": -0.014110897667706013,
+        "std_mean": 0.04212777316570282,
+        "mean_std": 1.0542689561843872,
+        "std_std": 0.2338474690914154,
+        "mean_rms": 1.0552395582199097,
+        "std_rms": 0.23368994891643524,
+        "mean_total_variation": 0.06628856062889099,
+        "std_total_variation": 0.011616925708949566
+      },
+      "trajectory_index": 69,
+      "reverse_step_from_start": 69,
+      "reverse_step_to_end": 11,
+      "denoising_progress": 0.8625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.433054447174072,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06624993681907654,
+      "std_total_variation": 0.011796361766755581,
+      "low_mode_energy_fractions": {
+        "4": 0.4211647874390678,
+        "8": 0.8939627472835051,
+        "16": 0.9961375656030687,
+        "32": 0.9994923488554176,
+        "48": 0.9997766334963838
+      },
+      "summary_stats": {
+        "mean_mean": -0.01427850779145956,
+        "std_mean": 0.04213911294937134,
+        "mean_std": 1.0543235540390015,
+        "std_std": 0.2338324636220932,
+        "mean_rms": 1.0552973747253418,
+        "std_rms": 0.2336726188659668,
+        "mean_total_variation": 0.06624993681907654,
+        "std_total_variation": 0.011796361766755581
+      },
+      "trajectory_index": 70,
+      "reverse_step_from_start": 70,
+      "reverse_step_to_end": 10,
+      "denoising_progress": 0.875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.431280612945557,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06611212342977524,
+      "std_total_variation": 0.01170043833553791,
+      "low_mode_energy_fractions": {
+        "4": 0.4211800335914062,
+        "8": 0.8939840242365842,
+        "16": 0.9961485486628994,
+        "32": 0.9995019754158904,
+        "48": 0.999785628016551
+      },
+      "summary_stats": {
+        "mean_mean": -0.014445681124925613,
+        "std_mean": 0.04215158149600029,
+        "mean_std": 1.0543638467788696,
+        "std_std": 0.2338128685951233,
+        "mean_rms": 1.0553407669067383,
+        "std_rms": 0.23365069925785065,
+        "mean_total_variation": 0.06611212342977524,
+        "std_total_variation": 0.01170043833553791
+      },
+      "trajectory_index": 71,
+      "reverse_step_from_start": 71,
+      "reverse_step_to_end": 9,
+      "denoising_progress": 0.8875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.430431842803955,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06597989797592163,
+      "std_total_variation": 0.011800693348050117,
+      "low_mode_energy_fractions": {
+        "4": 0.4211948639523211,
+        "8": 0.8940018056911819,
+        "16": 0.9961552796469587,
+        "32": 0.9995068987748786,
+        "48": 0.9997903325020434
+      },
+      "summary_stats": {
+        "mean_mean": -0.014585603028535843,
+        "std_mean": 0.04216475039720535,
+        "mean_std": 1.0543946027755737,
+        "std_std": 0.23379383981227875,
+        "mean_rms": 1.0553743839263916,
+        "std_rms": 0.23362958431243896,
+        "mean_total_variation": 0.06597989797592163,
+        "std_total_variation": 0.011800693348050117
+      },
+      "trajectory_index": 72,
+      "reverse_step_from_start": 72,
+      "reverse_step_to_end": 8,
+      "denoising_progress": 0.9
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.429101467132568,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06589391827583313,
+      "std_total_variation": 0.011813065968453884,
+      "low_mode_energy_fractions": {
+        "4": 0.42121672722939396,
+        "8": 0.8940281845220605,
+        "16": 0.9961643265947097,
+        "32": 0.9995137433315703,
+        "48": 0.9997965598411983
+      },
+      "summary_stats": {
+        "mean_mean": -0.014653822407126427,
+        "std_mean": 0.04217826575040817,
+        "mean_std": 1.0544039011001587,
+        "std_std": 0.2337893545627594,
+        "mean_rms": 1.0553855895996094,
+        "std_rms": 0.2336239069700241,
+        "mean_total_variation": 0.06589391827583313,
+        "std_total_variation": 0.011813065968453884
+      },
+      "trajectory_index": 73,
+      "reverse_step_from_start": 73,
+      "reverse_step_to_end": 7,
+      "denoising_progress": 0.9125
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.428154468536377,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.0658913254737854,
+      "std_total_variation": 0.011765452101826668,
+      "low_mode_energy_fractions": {
+        "4": 0.42125124305346473,
+        "8": 0.8940672056402974,
+        "16": 0.9961723084570282,
+        "32": 0.9995185415573931,
+        "48": 0.9998005401027131
+      },
+      "summary_stats": {
+        "mean_mean": -0.014628768898546696,
+        "std_mean": 0.04218542203307152,
+        "mean_std": 1.0544010400772095,
+        "std_std": 0.23381811380386353,
+        "mean_rms": 1.055382490158081,
+        "std_rms": 0.2336527556180954,
+        "mean_total_variation": 0.0658913254737854,
+        "std_total_variation": 0.011765452101826668
+      },
+      "trajectory_index": 74,
+      "reverse_step_from_start": 74,
+      "reverse_step_to_end": 6,
+      "denoising_progress": 0.925
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.42636775970459,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06573714315891266,
+      "std_total_variation": 0.011865873821079731,
+      "low_mode_energy_fractions": {
+        "4": 0.4213024636044178,
+        "8": 0.8941255413821491,
+        "16": 0.996184474408238,
+        "32": 0.999526196565374,
+        "48": 0.9998076831450754
+      },
+      "summary_stats": {
+        "mean_mean": -0.014581914059817791,
+        "std_mean": 0.042184289544820786,
+        "mean_std": 1.0543912649154663,
+        "std_std": 0.23388218879699707,
+        "mean_rms": 1.0553719997406006,
+        "std_rms": 0.23371747136116028,
+        "mean_total_variation": 0.06573714315891266,
+        "std_total_variation": 0.011865873821079731
+      },
+      "trajectory_index": 75,
+      "reverse_step_from_start": 75,
+      "reverse_step_to_end": 5,
+      "denoising_progress": 0.9375
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.424915313720703,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06564711034297943,
+      "std_total_variation": 0.011911645531654358,
+      "low_mode_energy_fractions": {
+        "4": 0.42136261729440483,
+        "8": 0.894193828127192,
+        "16": 0.996194853456917,
+        "32": 0.999531306989331,
+        "48": 0.999811971872298
+      },
+      "summary_stats": {
+        "mean_mean": -0.014564835466444492,
+        "std_mean": 0.04218021780252457,
+        "mean_std": 1.0543832778930664,
+        "std_std": 0.23396843671798706,
+        "mean_rms": 1.0553635358810425,
+        "std_rms": 0.23380400240421295,
+        "mean_total_variation": 0.06564711034297943,
+        "std_total_variation": 0.011911645531654358
+      },
+      "trajectory_index": 76,
+      "reverse_step_from_start": 76,
+      "reverse_step_to_end": 4,
+      "denoising_progress": 0.95
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.423356533050537,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.0655340701341629,
+      "std_total_variation": 0.011875265277922153,
+      "low_mode_energy_fractions": {
+        "4": 0.42142629644486357,
+        "8": 0.8942639601365725,
+        "16": 0.9962061841198384,
+        "32": 0.9995369438991057,
+        "48": 0.9998169811313056
+      },
+      "summary_stats": {
+        "mean_mean": -0.014584589749574661,
+        "std_mean": 0.04217464476823807,
+        "mean_std": 1.054396390914917,
+        "std_std": 0.23404733836650848,
+        "mean_rms": 1.0553767681121826,
+        "std_rms": 0.23388271033763885,
+        "mean_total_variation": 0.0655340701341629,
+        "std_total_variation": 0.011875265277922153
+      },
+      "trajectory_index": 77,
+      "reverse_step_from_start": 77,
+      "reverse_step_to_end": 3,
+      "denoising_progress": 0.9625
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.421792030334473,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06542812287807465,
+      "std_total_variation": 0.011915333569049835,
+      "low_mode_energy_fractions": {
+        "4": 0.42147566735008213,
+        "8": 0.8943233677081102,
+        "16": 0.9962181625304732,
+        "32": 0.9995433356793864,
+        "48": 0.9998227199934718
+      },
+      "summary_stats": {
+        "mean_mean": -0.014634731225669384,
+        "std_mean": 0.042170774191617966,
+        "mean_std": 1.0544661283493042,
+        "std_std": 0.2340954691171646,
+        "mean_rms": 1.0554471015930176,
+        "std_rms": 0.233930304646492,
+        "mean_total_variation": 0.06542812287807465,
+        "std_total_variation": 0.011915333569049835
+      },
+      "trajectory_index": 78,
+      "reverse_step_from_start": 78,
+      "reverse_step_to_end": 2,
+      "denoising_progress": 0.975
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.426854133605957,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06598357856273651,
+      "std_total_variation": 0.01179470308125019,
+      "low_mode_energy_fractions": {
+        "4": 0.42149929350766435,
+        "8": 0.894336180209342,
+        "16": 0.996195394720404,
+        "32": 0.9995158832021057,
+        "48": 0.9997954206242731
+      },
+      "summary_stats": {
+        "mean_mean": -0.014680776745080948,
+        "std_mean": 0.04216888174414635,
+        "mean_std": 1.054567813873291,
+        "std_std": 0.2340896874666214,
+        "mean_rms": 1.0555493831634521,
+        "std_rms": 0.2339240163564682,
+        "mean_total_variation": 0.06598357856273651,
+        "std_total_variation": 0.01179470308125019
+      },
+      "trajectory_index": 79,
+      "reverse_step_from_start": 79,
+      "reverse_step_to_end": 1,
+      "denoising_progress": 0.9875
+    },
+    {
+      "batch_size": 16,
+      "channels": 1,
+      "signal_length": 256,
+      "spectral_centroid": 5.430977821350098,
+      "dominant_mode": 3,
+      "mean_total_variation": 0.06645815074443817,
+      "std_total_variation": 0.011685095727443695,
+      "low_mode_energy_fractions": {
+        "4": 0.42153244328093104,
+        "8": 0.8943454186761713,
+        "16": 0.9961760351544933,
+        "32": 0.999493387627604,
+        "48": 0.9997727994432974
+      },
+      "summary_stats": {
+        "mean_mean": -0.014795784838497639,
+        "std_mean": 0.04216720908880234,
+        "mean_std": 1.054611086845398,
+        "std_std": 0.2340981811285019,
+        "mean_rms": 1.055594563484192,
+        "std_rms": 0.23393116891384125,
+        "mean_total_variation": 0.06645815074443817,
+        "std_total_variation": 0.011685095727443695
+      },
+      "trajectory_index": 80,
+      "reverse_step_from_start": 80,
+      "reverse_step_to_end": 0,
+      "denoising_progress": 1.0
+    }
+  ],
+  "real_reference_metrics": {
+    "batch_size": 256,
+    "channels": 1,
+    "signal_length": 256,
+    "spectral_centroid": 15.94279670715332,
+    "dominant_mode": 2,
+    "mean_total_variation": 0.2793947160243988,
+    "std_total_variation": 0.01808979921042919,
+    "low_mode_energy_fractions": {
+      "4": 0.3741465879940846,
+      "8": 0.5856847022208039,
+      "16": 0.7660070239318056,
+      "32": 0.885041216321209,
+      "48": 0.9290003649593053
+    },
+    "summary_stats": {
+      "mean_mean": -2.2464519133791327e-10,
+      "std_mean": 4.732666258888685e-09,
+      "mean_std": 0.9870871305465698,
+      "std_std": 0.16018424928188324,
+      "mean_rms": 0.987087070941925,
+      "std_rms": 0.16018424928188324,
+      "mean_total_variation": 0.2793947160243988,
+      "std_total_variation": 0.01808979921042919
+    }
+  }
+}

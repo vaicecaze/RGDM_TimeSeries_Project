@@ -1,0 +1,34 @@
+{
+  "energy_targets": [
+    {
+      "target_energy": 0.8,
+      "mode_index": 40,
+      "k_cutoff": 0.4908738521234052,
+      "achieved_energy": 0.8019431829452515
+    },
+    {
+      "target_energy": 0.9,
+      "mode_index": 45,
+      "k_cutoff": 0.5522330836388308,
+      "achieved_energy": 0.9151254892349243
+    },
+    {
+      "target_energy": 0.95,
+      "mode_index": 47,
+      "k_cutoff": 0.5767767762450011,
+      "achieved_energy": 0.9640414714813232
+    },
+    {
+      "target_energy": 0.99,
+      "mode_index": 64,
+      "k_cutoff": 0.7853981633974483,
+      "achieved_energy": 0.9902211427688599
+    }
+  ],
+  "elbow": {
+    "method": "elbow",
+    "mode_index": 49,
+    "k_cutoff": 0.6013204688511713,
+    "achieved_energy": 0.9825249314308167
+  }
+}
